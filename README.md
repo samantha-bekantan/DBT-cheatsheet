@@ -1,4 +1,4 @@
-#  dbt Cheat Sheet by Samantha, Begton and Ndoli
+#  dbt Cheat Sheet by Samantha, Begton and Ndoli 
 
 | Topic | Key Points | Commands / Notes |
 |-------|------------|------------------|
